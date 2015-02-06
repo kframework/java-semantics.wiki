@@ -1,20 +1,20 @@
-1. Int2Float: 3 arguments instead of 1
+Q Int2Float: 3 arguments instead of 1
 
-Int2Float(your int,53,11)
+A Int2Float(your int,53,11)
 
-2. Changed the syntax of Map update from Map [ Value / Key ] to Map [ Key <- Value ].
+Q Changed the syntax of Map update from Map [ Value / Key ] to Map [ Key <- Value ].
 
-3. Invalid now : _:MapItem
+Q Invalid now : _:MapItem
 
-use _|->_ instead of _:MapItem
+A use _|->_ instead of _:MapItem
 
-4. Invalid now : _:ListItem 
+Q Invalid now : _:ListItem 
 
-can still use ListItem()
+A can still use ListItem()
 
-5. [Error] Unsupported map pattern in the rule left-hand side (cannot match by values)
+Q [Error] Unsupported map pattern in the rule left-hand side (cannot match by values)
 
-you need to write auxilary functions in order to find MapItem by Value
+A you need to write auxilary functions in order to find MapItem by Value
 
 6. configuration: more rigorous cell type
 
