@@ -45,7 +45,9 @@ A If you define one syntax with [function] attribute, all needs to add [function
 
 A should use .List instead of dot in some places.
 
-How to find the wrong place! from where kompile --debug stops, add breakpoint in Java Program (K src code), run kompile debug mode again, and find rule
+>Q How to find the wrong place if it is not expicitly given?
+
+A from where kompile --debug stops, add breakpoint in Java Program (K src code), run kompile debug mode again, and find rule
 
 >Q Cannot compute least sort of term: 'ParamImpl('class_(Id(#"java.lang.Object")),, Id(#"e"))
 Possible least sorts are: [Param, ExtKResult]
